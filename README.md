@@ -1,5 +1,5 @@
 # 💫 About Me:
-🧠 About Me<br><br>Aspiring AI Engineer and Software Developer passionate about Artificial Intelligence, Machine Learning, and building intelligent systems.<br><br>Interested in Biotechnology, Bioinformatics, and Computational Biology, exploring how technology and science can solve real-world problems.<br><br>🚀 Learning, researching, and building innovative technologies.
+🧠 About Me<br><br>Aspiring AI Engineer and Software Developer passionate about Artificial Intelligence, Machine Learning, and building intelligent systems.<br><br>Interested in Biotechnology, Bioinformatics, and Computational Biology, exploring how technology and science can solve real world problems.<br><br>🚀 Learning, researching, and building innovative technologies.
 
 
 ## 🌐 Socials:
